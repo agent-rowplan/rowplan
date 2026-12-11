@@ -16,7 +16,9 @@ A source checkout installs with `python -m pip install .`. Select optional integ
 
 ## Documentation
 
-The source repository includes task-oriented guides under `docs/`. From a checkout, install `mkdocs==1.6.1` and run `python -m mkdocs serve` to browse the searchable documentation locally.
+Start with the installation guide, then choose the JSON query language or Python compute for your task. [RowPlan documentation](https://agent-rowplan.github.io/rowplan/) · [Quickstart](https://agent-rowplan.github.io/rowplan/quickstart/) · [Python compute](https://agent-rowplan.github.io/rowplan/python-compute/)
+
+From a source checkout, install `mkdocs==1.6.1` and run `python -m mkdocs serve` to browse the documentation locally.
 
 ## Computations beyond tables
 

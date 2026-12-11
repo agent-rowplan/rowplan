@@ -1,6 +1,8 @@
 site_name: RowPlan
 site_description: Run bounded JSON queries and sandboxed Python computations for AI agents. Learn how to bind data, validate model output and integrate RowPlan with MCP, A2A and serverless hosts.
-site_url: !ENV ROWPLAN_DOCS_URL
+site_url: !ENV [ROWPLAN_DOCS_URL, 'https://agent-rowplan.github.io/rowplan/']
+repo_url: https://github.com/agent-rowplan/rowplan
+edit_uri: edit/main/docs/
 theme:
   name: mkdocs
   custom_dir: docs-theme
