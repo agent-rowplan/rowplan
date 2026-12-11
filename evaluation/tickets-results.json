@@ -1,0 +1,98 @@
+[
+  {
+    "task": 1,
+    "suite": "tickets",
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"answer\": \"Count the tickets assigned to the team 'red'.\"\n}\n```",
+    "elapsed_s": 7.888
+  },
+  {
+    "task": 1,
+    "suite": "tickets",
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\"answer\": {\"kind\": \"count\"}, \"filters\": [{\"field\": \"team\", \"cmp\": \"eq\", \"value\": \"red\"}]}\n",
+    "elapsed_s": 2.67
+  },
+  {
+    "task": 2,
+    "suite": "tickets",
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\"answer\": {\"kind\": \"count\"}, \"filters\": [{\"field\": \"ticket\", \"cmp\": \"eq\" ,\"value\": \"ticket\"}, {\"field\": \"ticket\", \"cmp\": \"eq\" ,\"value\": \"ticket\"}]}",
+    "elapsed_s": 6.046
+  },
+  {
+    "task": 2,
+    "suite": "tickets",
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"answer\": \"rows\"\n}\n```",
+    "elapsed_s": 0.985
+  },
+  {
+    "task": 3,
+    "suite": "tickets",
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"ticket\": \"text\",\n  \"team\": \"text\",\n  \"minutes\": \"number\",\n  \"closed\": \"boolean\",\n  \"limit\": \"number\"\n}\n```",
+    "elapsed_s": 4.889
+  },
+  {
+    "task": 3,
+    "suite": "tickets",
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\"kind\": \"sum\", \"field\": \"minutes\"}\n}\n",
+    "elapsed_s": 1.808
+  },
+  {
+    "task": 4,
+    "suite": "tickets",
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\"answer\": {\"kind\": \"count\"}, \"filters\": [{\"field\": \"closed\", \"cmp\": \"eq\", \"value\": true}]}",
+    "elapsed_s": 4.862
+  },
+  {
+    "task": 4,
+    "suite": "tickets",
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"answer\": \"count\"\n}\n```",
+    "elapsed_s": 0.997
+  },
+  {
+    "task": 5,
+    "suite": "tickets",
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"ticket\": \"closed ticket\",\n  \"team\": \"text\",\n  \"minutes\": 15,\n  \"closed\": true,\n  \"column\": \"closed\"\n}\n```",
+    "elapsed_s": 5.072
+  },
+  {
+    "task": 5,
+    "suite": "tickets",
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\"kind\": \"count\"},\n  \"filters\": [\n    {\n      \"field\": \"closed\",\n      \"cmp\": \"ne\",\n      \"value\": false\n    }\n  ],\n  \"sort\": {\"field\": \"closed\", \"order\": \"desc\"}\n}",
+    "elapsed_s": 5.265
+  },
+  {
+    "task": 6,
+    "suite": "tickets",
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\"answer\": {\"kind\": \"count\"}, \"filters\": [{\"field\": \"minutes\", \"cmp\": \"gte\", \"value\": 1000}]}",
+    "elapsed_s": 4.403
+  },
+  {
+    "task": 6,
+    "suite": "tickets",
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"result\": [\n    {\n      \"ticket\": \"Ticket A\",\n      \"team\": \"Team X\",\n      \"minutes\": 120,\n      \"closed\": false\n    },\n    {\n      \"ticket\": \"Ticket B\",\n      \"team\": \"Team Y\",\n      \"minutes\": 90,\n      \"closed\": true\n    }\n  ]\n}\n```",
+    "elapsed_s": 5.113
+  }
+]

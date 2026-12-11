@@ -1,0 +1,98 @@
+[
+  {
+    "task": 1,
+    "mode": "prompt",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}\n",
+    "elapsed_s": 8.641
+  },
+  {
+    "task": 1,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}\n",
+    "elapsed_s": 1.999
+  },
+  {
+    "task": 2,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.262
+  },
+  {
+    "task": 2,
+    "mode": "prompt",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.051
+  },
+  {
+    "task": 3,
+    "mode": "prompt",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}\n",
+    "elapsed_s": 1.988
+  },
+  {
+    "task": 3,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}\n",
+    "elapsed_s": 2.058
+  },
+  {
+    "task": 4,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"region\",\"cmp\":\"eq\",\"value\":\"east\"},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.876
+  },
+  {
+    "task": 4,
+    "mode": "prompt",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"region\",\"cmp\":\"east\",\"value\":\"east\"},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.209
+  },
+  {
+    "task": 5,
+    "mode": "prompt",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.517
+  },
+  {
+    "task": 5,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.255
+  },
+  {
+    "task": 6,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"gt\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.344
+  },
+  {
+    "task": 6,
+    "mode": "prompt",
+    "text": "```json\n{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"eq\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}\n```",
+    "elapsed_s": 2.788
+  },
+  {
+    "task": 7,
+    "mode": "prompt",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"ne\",\"value\":false},{\"op\":\"sum\",\"field\":\"amount\"}]}]",
+    "elapsed_s": 2.436
+  },
+  {
+    "task": 7,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"ne\",\"value\":false},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.421
+  },
+  {
+    "task": 8,
+    "mode": "schema",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"gt\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.184
+  },
+  {
+    "task": 8,
+    "mode": "prompt",
+    "text": "{\"source\":\"orders\",\"steps\":[{\"op\":\"where\",\"field\":\"paid\",\"cmp\":\"gt\",\"value\":true},{\"op\":\"sum\",\"field\":\"amount\"}]}",
+    "elapsed_s": 2.043
+  }
+]

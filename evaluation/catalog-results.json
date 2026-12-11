@@ -1,0 +1,114 @@
+[
+  {
+    "task": 1,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"op\": \"SELECT\",\n  \"arguments\": [{\"field\": \"id\", \"value\": \"1\"}, {\"field\": \"region\", \"value\": \"1\"}, {\"field\": \"paid\", \"value\": \"false\"}]\n}\n```",
+    "elapsed_s": 12.557
+  },
+  {
+    "task": 1,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"id\"},\n{\"op\": \"count\"},\n{\"op\": \"pluck\", \"field\": \"id\"}\n]}\n",
+    "elapsed_s": 3.678
+  },
+  {
+    "task": 2,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"amount\"},\n{\"op\": \"sum\", \"field\": \"amount\"}\n]}\n",
+    "elapsed_s": 6.802
+  },
+  {
+    "task": 2,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"op\": \"SUM\",\n  \"steps\": [\n    {\n      \"op\": \"SELECT\",\n      \"arguments\": {\n        \"fields\": [\"amount\"]\n      }\n    },\n    {\n      \"op\": \"GROUP BY\",\n      \"arguments\": {\n        \"fields\": [\"amount\"]\n      }\n    },\n    {\n      \"op\": \"SUM\",\n      \"arguments\": {\n        \"field\": \"amount\"\n      }\n    }\n  ]\n}\n```",
+    "elapsed_s": 7.0
+  },
+  {
+    "task": 3,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"op\": \"SELECT\",\n  \"steps\": [\n    {\n      \"op\": \"SELECT\",\n      \"arguments\": {\"fields\": [\"orders.id\", \"orders.paid\"]}\n    }\n  ]\n}\n```",
+    "elapsed_s": 6.982
+  },
+  {
+    "task": 3,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"id\"},\n{\"op\": \"count\"},\n{\"op\": \"pluck\", \"field\": \"id\"}\n]}",
+    "elapsed_s": 2.985
+  },
+  {
+    "task": 4,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"id\"},\n{\"op\": \"select\", \"fields\": [\"id\"]},\n{\"op\": \"sort\", \"field\": \"id\", \"order\": \"asc\"}\n]\n}",
+    "elapsed_s": 8.631
+  },
+  {
+    "task": 4,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"steps\": [\n    {\n      \"op\": \"SELECT\",\n      \"arguments\": {\"field\": \"id\", \"select\": \"orders\", \"region\": \"east\"}\n    }\n  ]\n}\n```",
+    "elapsed_s": 3.021
+  },
+  {
+    "task": 5,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"steps\": [\n    {\n      \"op\": \"SELECT\",\n      \"arguments\": {\n        \"fields\": [\"id\", \"amount\"]\n      }\n    }\n  ]\n}\n```",
+    "elapsed_s": 7.661
+  },
+  {
+    "task": 5,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"id\"},\n{\"op\": \"pluck\", \"field\": \"amount\"}\n]}\n",
+    "elapsed_s": 3.196
+  },
+  {
+    "task": 6,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"id\"},\n{\"op\": \"sort\", \"field\": \"amount\", \"order\": \"desc\"}\n]\n}",
+    "elapsed_s": 6.69
+  },
+  {
+    "task": 6,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"steps\": [\n    {\n      \"op\": \"SELECT\",\n      \"arguments\": {\n        \"fields\": [\"id\"]\n      }\n    },\n    {\n      \"op\": \"ORDER BY\",\n      \"arguments\": {\n        \"field\": \"id\",\n        \"order\": \"desc\"\n      }\n    },\n    {\n      \"op\": \"LIMIT\",\n      \"arguments\": {\n        \"n\": 2\n      }\n    },\n    {\n      \"op\": \"WITH RECURSIVE\",\n      \"arguments\": {\n        \"field\": \"id\"\n      },\n      \"steps\": [\n        {\n          \"op\": \"SELECT\",\n          \"arguments\": {\n            \"field\": \"id\"\n          }\n        }\n      ]\n    },\n    {\n      \"op\": \"WITH RECURSIVE\",\n      \"arguments\": {\n        \"field\": \"id\"\n      },\n      \"steps\": [\n        {\n          \"op\": \"SELECT\",\n          \"arguments\": {\n            \"field\": \"id\"\n          }\n        }\n      ]\n    },\n    {\n      \"op\": \"WITH RECURSIVE\",\n      \"arguments\": {\n        \"field\": \"id\"\n      },\n      \"steps\": [\n        {\n          \"op\": \"SELECT\",\n          \"arguments\": {\n            \"field",
+    "elapsed_s": 16.682
+  },
+  {
+    "task": 7,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"op\": \"SUM\",\n  \"fields\": [\"amount\"],\n  \"args\": {\n    \"region\": \"west\",\n    \"value\": \"unpaid orders\"\n  }\n}\n```",
+    "elapsed_s": 7.05
+  },
+  {
+    "task": 7,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"amount\"},\n{\"op\": \"sum\", \"field\": \"amount\"},\n{\"op\": \"pluck\", \"field\": \"amount\"}\n]}",
+    "elapsed_s": 3.67
+  },
+  {
+    "task": 8,
+    "mode": "schema",
+    "prompt_style": "catalog",
+    "text": "{\"source\": \"orders\", \"steps\": [\n{\"op\": \"pluck\", \"field\": \"id\"},\n{\"op\": \"sort\", \"field\": \"id\", \"order\": \"asc\"}\n]\n}",
+    "elapsed_s": 7.698
+  },
+  {
+    "task": 8,
+    "mode": "prompt",
+    "prompt_style": "catalog",
+    "text": "```json\n{\n  \"op\": \"SELECT\",\n  \"steps\": [\n    {\n      \"op\": \"SELECT\",\n      \"arguments\": {\n        \"fields\": [\"orders\"]\n      }\n    },\n    {\n      \"op\": \"COUNT\",\n      \"arguments\": {\n        \"field\": \"orders\",\n        \"order_by\": \"orders\"\n      }\n    }\n  ]\n}\n```",
+    "elapsed_s": 6.207
+  }
+]

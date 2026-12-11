@@ -1,0 +1,72 @@
+[
+  {
+    "suite": "orders",
+    "task": 1,
+    "text": "{\"expression\": \"len(orders)\"}\n"
+  },
+  {
+    "suite": "orders",
+    "task": 2,
+    "text": "{\n  \"expression\": \"sum(amount)\"\n}\n"
+  },
+  {
+    "suite": "orders",
+    "task": 3,
+    "text": "{\n  \"expression\": \"len(orders) where paid == True\"\n}\n"
+  },
+  {
+    "suite": "orders",
+    "task": 4,
+    "text": "{\"expression\": \"id\"}\n"
+  },
+  {
+    "suite": "orders",
+    "task": 5,
+    "text": "{\"expression\": \"id, amount\"}\n"
+  },
+  {
+    "suite": "orders",
+    "task": 6,
+    "text": "{\"expression\": \"id\"}\n"
+  },
+  {
+    "suite": "orders",
+    "task": 7,
+    "text": "{ \"expression\": \"sum(amount) where paid is False and region == 'west'\"}\n"
+  },
+  {
+    "suite": "orders",
+    "task": 8,
+    "text": "{\n  \"expression\": \"len(orders) > 0 and any(order['amount'] >= 10 for order in orders)\"\n}\n"
+  },
+  {
+    "suite": "tickets",
+    "task": 1,
+    "text": "{\"expression\": \"len(rows) - 1\"}\n"
+  },
+  {
+    "suite": "tickets",
+    "task": 2,
+    "text": "{\"expression\": \"ticket\"}\n"
+  },
+  {
+    "suite": "tickets",
+    "task": 3,
+    "text": "{\"expression\": \"sum(d[\"}\n"
+  },
+  {
+    "suite": "tickets",
+    "task": 4,
+    "text": "{\"expression\": \"tickets[0][\"}\n"
+  },
+  {
+    "suite": "tickets",
+    "task": 5,
+    "text": "{\n  \"expression\": \"len(filter(lambda x: x['closed'] == False and x['minutes'] < 15, rows))\"\n}\n"
+  },
+  {
+    "suite": "tickets",
+    "task": 6,
+    "text": "{\"expression\": \"min(ticket)\"}\n"
+  }
+]

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "agent-rowplan"
+version = "0.2.0"
+description = "Bounded JSON queries and optional sandboxed Python compute for AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["agents", "json", "serverless", "mcp", "data-processing"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.optional-dependencies]
+compute = ["pydantic-monty==1.7.0"]
+mcp = ["mcp>=1.30,<2"]
+a2a = ["a2a-sdk[http-server]>=1.4.1,<2"]
+pandas = ["pandas>=2,<4"]
+
+[project.scripts]
+rowplan = "rowplan.cli:main"
+
+[tool.uv.build-backend]
+module-name = "rowplan"
+source-include = ["RESEARCH.md", "js/**", "evaluation/**", "examples/**", "tests/**", "mkdocs.yml", "docs/**", "docs-theme/**"]

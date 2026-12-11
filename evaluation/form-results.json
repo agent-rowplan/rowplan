@@ -1,0 +1,114 @@
+[
+  {
+    "task": 1,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"id\": \"text\",\n  \"region\": \"text\",\n  \"amount\": \"number\",\n  \"paid\": \"boolean\",\n  \"count\": \"number\",\n  \"limit\": \"number\"\n}\n```",
+    "elapsed_s": 9.689
+  },
+  {
+    "task": 1,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\"kind\": \"count\"}\n}\n",
+    "elapsed_s": 1.35
+  },
+  {
+    "task": 2,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\"kind\": \"sum\", \"field\": \"amount\"}\n}\n",
+    "elapsed_s": 4.276
+  },
+  {
+    "task": 2,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"id\": \"12345\",\n  \"region\": \"North\",\n  \"amount\": \"1000\",\n  \"paid\": false,\n  \"id\": \"12345\",\n  \"country\": \"North\",\n  \"order_id\": \"12345\",\n  \"date\": \"2023-10-26\",\n  \"order_type\": \"purchase\"\n}\n```",
+    "elapsed_s": 6.063
+  },
+  {
+    "task": 3,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"action\": \"answer\",\n  \"answer\": \"1\"\n}\n```",
+    "elapsed_s": 3.431
+  },
+  {
+    "task": 3,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\"kind\": \"count\"},\n  \"filters\": [\n    {\n      \"field\": \"paid\",\n      \"cmp\": \"eq\"\n    ,\n    \"value\": true\n  },\n  {\n    \"field\": \"paid\",\n    \"cmp\": \"eq\"\n  ,\n  \"value\": true\n  }\n  ]\n}\n",
+    "elapsed_s": 6.429
+  },
+  {
+    "task": 4,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\n    \"kind\": \"count\"\n    }\n  }\n",
+    "elapsed_s": 4.192
+  },
+  {
+    "task": 4,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"answer\": [\n    \"east\",\n    \"12345\"\n  ]\n}\n```",
+    "elapsed_s": 1.786
+  },
+  {
+    "task": 5,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"id\": \"123\",\n  \"amount\": \"100.00\"\n}\n```",
+    "elapsed_s": 4.589
+  },
+  {
+    "task": 5,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\n    \"kind\": \"columns\",\n    \"fields\": [\"id\", \"amount\"]\n  }\n}\n",
+    "elapsed_s": 2.397
+  },
+  {
+    "task": 6,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\n    \"kind\": \"count\"\n    }\n  }\n",
+    "elapsed_s": 3.728
+  },
+  {
+    "task": 6,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"answer\": [\n    \"1\",\n    \"2\"\n  ]\n}\n```",
+    "elapsed_s": 1.544
+  },
+  {
+    "task": 7,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"id\": \"123\",\n  \"region\": \"west\",\n  \"amount\": \"100\",\n  \"paid\": false\n}\n```",
+    "elapsed_s": 4.73
+  },
+  {
+    "task": 7,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\n    \"kind\": \"sum\",\n    \"field\": \"amount\"\n  }\n}\n",
+    "elapsed_s": 2.166
+  },
+  {
+    "task": 8,
+    "mode": "schema",
+    "prompt_style": "form",
+    "text": "{\n  \"answer\": {\"kind\": \"count\"},\n  \"filters\": [\n    {\n      \"field\": \"amount\",\n      \"cmp\": \"gte\"\n    ,\n    \"value\": 10\n    }\n  ]\n}\n",
+    "elapsed_s": 6.123
+  },
+  {
+    "task": 8,
+    "mode": "prompt",
+    "prompt_style": "form",
+    "text": "```json\n{\n  \"id\": \"text\",\n  \"region\": \"text\",\n  \"amount\": \"number\",\n  \"paid\": \"boolean\",\n  \"columns\": {\"id\": \"text\", \"region\": \"text\", \"amount\": \"number\", \"paid\": \"boolean\"},\n  \"filters\": {\"amount\": \"number\", \"paid\": \"boolean\"},\n  \"sort\": \"amount\"\n}\n```",
+    "elapsed_s": 4.883
+  }
+]
